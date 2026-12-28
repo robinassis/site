@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+nav, .Contacts_Box{
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+/* HEADER */
+header {
+    background-color: #002E5D;
+    color: #fff;
+}
+
+/* NAV */
+.Nav01 {
+    display: flex;
+    justify-content: space-between;
+    padding: 1px 0;
+    align-items: center;
+}
+
+.Nav01 a {
+    text-decoration: none;
+
+}
+
+/* LGOG */
+.Logo {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+.Logo a {
+    color: #fff;
+    font-size: 24px;
+    margin-left: 10px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+
+.Logo img {
+    width: 40px;
+    height: 40px;
+}
+
+/* SEARCh */
+.Search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #D9D9D9;
+    width: 200px;
+    height: 30px;
+    border-radius: 15px;
+}
+
+.Search p {
+    text-decoration: none;
+    color: #666666;
+    font-size: 15px;
+    font-weight: bold
+}
+
+.Search img {
+    margin-left: 20px;
+    width: 20px;
+    height: 20px;
+    opacity: 50%;
+}
+
+
+.Ul_Menu{
+    
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Alinha o menu à esquerda como a logo */
+    padding: 0; /* Remover padding desnecessário */
+    width: auto;
+    
+}
+
+.Ul_Menu li { 
+    list-style: none;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center; /* Espaçamento entre os itens */
+    padding: 7px 13px;
+    justify-content: space-between;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.Ul_Menu li:hover {
+    border: solid #fff 1px;
+
+}
+
+.Ul_Menu li a {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    font-size: 14px;
+}
+
+.Ul_Menu li img {
+    width: 17px;
+    height: 17px;
+    margin-right: 10px;
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+}
+
+h1, h2 {
+    color: #002E5D;
+    margin-bottom: 20px;
+}
+
+.continentes, .destinos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 2px solid #002E5D;
+    color: #002E5D;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+button:hover {
+    background-color: #002E5D;
+    color: #fff;
+}
+
+.mapa {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.mapa img {
+    width: 60%;
+    border-radius: 10px;
+    transition: filter 0.3s;
+    filter: drop-shadow(0px 0px 15px rgba(0, 0, 0, 0.1));
+}

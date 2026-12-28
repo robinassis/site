@@ -1,0 +1,655 @@
+/* Boa Sorte */
+
+/* /// TESTE /// crie um css básico só para testar, favor apagar */
+
+
+
+/* BANNER 02 */
+/* DESTINOS */
+/* FOOTER*/
+
+
+/* MENU */
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+img  {
+    width: 50px;
+    height: 50px;
+}
+
+.Banner_002_Img, nav, .Details_Cards, .Packages_Rows, .Destination_Box, .About_Box, .Contacts_Box{
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+.Packages_Rows_02_Cards_001:hover, .Packages_Rows_02_Cards_002:hover, .Packages_Rows_02_Cards_003:hover, .Packages_Rows_02_Cards_004:hover, .Packages_Rows_01_Cards_001:hover, .Packages_Rows_01_Cards_002:hover, .Packages_Rows_01_Cards_003:hover, .Packages_Rows_01_Cards_004:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.Destination_Box_01_Brazil:hover, .Destination_Box_01_Italy:hover, .Destination_Box_02_Japão:hover, .Destination_Box_02_EUA:hover, .Destination_Box_02_Austrália:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+/* HEADER */
+header {
+    background-color: #002E5D;
+    color: #fff;
+}
+
+/* NAV */
+.Nav01 {
+    display: flex;
+    justify-content: space-between;
+    padding: 1px 0;
+    align-items: center;
+}
+
+.Nav01 a {
+    text-decoration: none;
+
+}
+
+/* LGOG */
+.Logo {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+.Logo a {
+    color: #fff;
+    font-size: 24px;
+    margin-left: 10px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+
+.Logo img {
+    width: 40px;
+    height: 40px;
+}
+
+/* SEARCh */
+.Search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #D9D9D9;
+    width: 200px;
+    height: 30px;
+    border-radius: 15px;
+}
+
+.Search p {
+    text-decoration: none;
+    color: #666666;
+    font-size: 15px;
+    font-weight: bold
+}
+
+.Search img {
+    margin-left: 20px;
+    width: 20px;
+    height: 20px;
+    opacity: 50%;
+}
+
+
+.Ul_Menu{
+    
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Alinha o menu à esquerda como a logo */
+    padding: 0; /* Remover padding desnecessário */
+    width: auto;
+    
+}
+
+.Ul_Menu li { 
+    list-style: none;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center; /* Espaçamento entre os itens */
+    padding: 7px 13px;
+    justify-content: space-between;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.Ul_Menu li:hover {
+    border: solid #fff 1px;
+
+}
+
+.Ul_Menu li a {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    font-size: 14px;
+}
+
+.Ul_Menu li img {
+    width: 17px;
+    height: 17px;
+    margin-right: 10px;
+}
+
+/* BANNER 01 */
+.Banner_001 {
+    background: url(../Img/Banner/Banner_01.png) no-repeat center center;
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.Banner_Intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction:  column;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+
+.Banner_Text {
+    text-align: center;
+    margin-bottom: 70px;
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction:  column;
+}
+
+.Banner_Text h1{
+    font-weight: bold;
+    font-size: 47px;
+    margin: 0px;
+}
+
+.Banner_Text h2 {
+    font-weight: 10;
+    margin-bottom: 20px;
+    font-size: 37px;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+
+.Banner_Button a {
+    display: inline-block;
+    padding: 10px 25px; 
+    background-color: #FFDD00; 
+    color: #000; 
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px; 
+    border: none; 
+    font-size: 16px; 
+    cursor: pointer; 
+    transition: background-color 0.3s;
+}
+
+.Banner_Button a:hover {
+    background-color: #fff3a3; /* Cor do botão ao passar o mouse */
+}
+
+/* DETAILS */
+.Details {
+    background-color: #efefef;
+}
+
+.Details_Cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    top: -50px;
+    z-index: 2;
+}
+
+.Details_Cards_001, .Details_Cards_002, .Details_Cards_003 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    background-color: #FFDD00;
+    width: 325px;
+    height:280px;
+    border-radius: 30px;
+}
+
+
+.Details_Cards_Icon_001, .Details_Cards_Icon_002, .Details_Cards_Icon_003 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Details_Cards img {
+    width: 100px;
+    height: 100px;
+}
+
+.Details_Cards h1 {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.Details_Cards h2 {
+    font-size: 16px;
+    margin: 0px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.Banner_002_Img {
+    background: url(../Img/Banner/Banner_02.jpg) no-repeat center center;
+    background-size: cover;
+    height: 600px;
+    width: 1200px;
+    border-radius: 30px;
+}
+
+.Banner_002 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PACKAGES */
+
+.Packages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #efefef;
+    padding: 50px;
+
+}
+
+.Packages_Rows {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.Packages_Rows h1 {
+    color: #002E5D;
+    font-family: 'Roboto';
+    font-size: 30px;
+    margin: 0;
+}
+
+
+.Packages_Rows h2 {
+    color: #fff;
+    background-color: #3399FF;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.Packages_Rows_01, .Packages_Rows_02 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.Packages_Rows_02 {
+    margin-top: 40px;
+}
+
+.Packages_Rows_01_Cards, .Packages_Rows_02_Cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 14px;
+}
+
+.Packages_Rows_01_Cards img, .Packages_Rows_02_Cards img {
+    width: 100%;
+    height: 7rem;
+    object-fit: cover;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.Packages_Rows_01_Cards_001_Img {
+    display: block;
+}
+
+.Packages_Rows_01_Cards_001, .Packages_Rows_01_Cards_002, .Packages_Rows_01_Cards_003, .Packages_Rows_01_Cards_004, .Packages_Rows_02_Cards_001, .Packages_Rows_02_Cards_002, .Packages_Rows_02_Cards_003, .Packages_Rows_02_Cards_004 {
+    width: 220px;
+    height: 340px;
+    background-color: #FFFFFF;
+    text-align: center;
+    border-radius: 30px;
+}
+
+.Packages_Main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.Packages_Main h3 {
+    font-size: 18px;
+    margin: 0;
+    font-family: 'Roboto';
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.Packages_Main p {
+    font-size: 14px;
+    margin: 0px;
+    text-align: center;
+    color: #4F4F4F;
+    font-weight: bold;
+}
+
+.Packages_Main h4 {
+    font-weight: bold;
+    color: #4F4F4F;
+    text-align: start;
+    font-size: 10px;
+    margin: 0;
+    margin-top: 70px;
+    margin-bottom: 7px;
+}
+
+.Packages_Main span {
+    font-weight: bold;
+}
+
+.Packages_Main del {
+    font-size: 13px;
+    color: #DC574E;
+}
+
+.Packages_Main strong {
+    font-size: 19px;
+    color: #002E5D;
+}
+
+
+
+/* DESTINOS */
+
+.Destination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.Destination_Box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.Destination_Box_Title h1{
+    color: #002E5D;
+    font-family: 'Roboto';
+    font-size: 30px;
+    margin: 0;
+    margin-bottom: 30px;
+}
+
+.Destination_Box_Main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Destination_Box_01, .Destination_Box_02 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.Destination_Box_01_Brazil {
+    background: url(../Img/Banner/Dest_01.png) no-repeat center center;
+    background-size: cover;
+    height: 180px;
+    width: 480px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: end;
+}
+
+.Destination_Box_01_Brazil h2 {
+    margin: 0;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 1);
+}
+
+.Destination_Box_01_Italy {
+    background: url(../Img/Banner/Dest_02.png) no-repeat center center;
+    background-size: cover;
+    height: 180px;
+    width: 480px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: end;
+}
+
+.Destination_Box_01_Italy h2 {
+    margin: 0;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 1);
+}
+
+
+.Destination_Box_02_Japão {
+    background: url(../Img/Banner/Dest_03.png) no-repeat center center;
+    background-size: cover;
+    height: 180px;
+    width: 313px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: end;
+}
+
+.Destination_Box_02_Japão h2 {
+    margin: 0;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 1);
+}
+
+
+.Destination_Box_02_EUA {
+    background: url(../Img/Banner/Dest_04.png) no-repeat center center;
+    background-size: cover;
+    height: 180px;
+    width: 313px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: end;
+}
+
+.Destination_Box_02_EUA h2 {
+    margin: 0;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 1);
+}
+
+
+.Destination_Box_02_Austrália {
+    background: url(../Img/Banner/Dest_05.png) no-repeat center center;
+    background-size: cover;
+    height: 180px;
+    width: 313px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: end;
+}
+
+.Destination_Box_02_Austrália h2 {
+    margin: 0;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 1);
+}
+
+
+.Contacts {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Contacts_Box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.Contacts_Box_Main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* SOBRE */
+
+.About {
+    background-color: #efefef;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.About_Box {
+    background: url(../Img/Banner/About.png) no-repeat center center;
+    background-size: cover;
+    height: 400px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.About_Box_Main_Text {
+    width: 900px;
+    text-align: center;
+}
+
+.About_Box_Main_Text h1 {
+    color: #fff;
+    font-size: 50px;
+}
+
+.About_Box_Main_Text p {
+    color: #fff;
+    font-size: 25px;
+    font-weight: lighter;
+}
+
+.About_Box_Main_Text span {
+    color: #FFDD00;
+}
+
+/*Rodapé*/
+
+footer{
+    background-color: #002E5D;
+    display: flex;
+    justify-content: center;
+    flex-direction: center;
+    align-items: center;
+}
+
+.Contacts_Box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #fff;
+}
+
+.Contacts_Box_Main {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 70px;
+    text-align: start;
+    margin: 0;
+}
+
+.Contacts_Box_Down {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: start;
+    margin: 0;
+    margin-top: 20px;
+}
+
+.Contacts_Box_Detail {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+}
+
+.Contacts_Box_Detail h5 {
+    margin: 0;
+}
+
+.Contacts_Box_Detail h4 {
+    margin: 0;
+}

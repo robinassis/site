@@ -1,0 +1,381 @@
+/* Boa Sorte */
+
+/* /// TESTE /// crei um css basico so para testar, favor apagar */
+
+/* NAV */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f1eb8a;
+}
+
+.Banner_Button a { /*cor do cabeçalho */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.Banner_Button a:hover {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+
+/* Cabeçalho */
+header {
+    background-color: #292a29;
+    color: white;
+    padding: 1px 0;
+    text-align: left;
+}
+
+header .logo h1 a { /*logo */
+    color: white;
+    text-decoration: none;
+    text-align: left;
+}
+
+header .logo > img  { /* imagens do icone 1 */
+    width: 100px;
+    height: 100px;
+    margin-left: 30px;
+    padding-top: 40px;
+    
+  
+}
+
+
+
+/* Menu de navegação */
+nav .Main_Menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    padding: 0;
+}
+
+nav .Main_Menu ul li {
+    margin: 0 20px;
+}
+
+nav .Main_Menu ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+nav .Main_Menu ul li a:hover {
+    color: #ddd;
+}
+
+/* Banner */
+.Banner_001 {
+    background: url(img/Banner/Banner.jpg) no-repeat center center;
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(15, 2, 2);
+    text-align: center;
+}
+
+.Details_Cards_Icon_001 > img  { /* imagens do icone 1 */
+    width: 400px;
+    height: 400px;
+}
+
+.Details_Cards_Icon_002 > img  { /* imagens do icone 2 */
+    width: 400px;
+    height: 400px;
+}
+
+.Details_Cards_Icon_003 > img  { /* imagens do icone 3 */
+    width: 400px;
+    height: 400px;
+}
+
+
+
+.Banner_Button button:hover {
+    background-color: #FF3E3E;
+}
+
+/* Seção de detalhes */
+.Details {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.Details_Cards {
+    display: flex;
+    justify-content: space-around;
+}
+
+.Details_Cards div {
+    background-color: white;
+    padding: 20px;
+    margin: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.Details_Cards h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.Details_Cards h2 {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Pacotes de destaques */
+.Packages_Rows_01_Cards_001_Img > img  { /* imagens do card */
+    width: 265px;
+    height: 250px;
+}
+
+.Packages_Rows_02_Cards_001_Img > img  { /* imagens do card2 */
+    width: 265px;
+    height: 250px;
+}
+
+.Packages_Rows_02_Cards_002_Img > img  { /* imagens do card2 */
+    width: 265px;
+    height: 250px;
+}
+
+.Packages_Rows_02_Cards_003_Img > img  { /* imagens do card2 */
+    width: 265px;
+    height: 250px;
+}
+
+.Packages_Rows_02_Cards_004_Img > img  { /* imagens do card2 */
+    width: 265px;
+    height: 250px;
+}
+
+div > h2, h1 {
+
+    text-align: center;
+    font-size: 50px ;
+       
+}
+div {
+    margin: 0px;
+}
+
+.Packages_Rows_01_Cards_001_text > h4  { /* texto do card 01 */
+    
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.Packages_Rows_01_Cards_002_text > h4  { /* texto do card 02 */
+    
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.Packages_Rows_01_Cards_003_text > h4 { /* texto do card 03 */
+    
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.Packages_Rows_01_Cards_004_text > h4 { /* texto do card 04 */
+    
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.Packages_Rows_02_Cards_001_text > h4 {
+
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+
+}
+
+.Packages_Rows_02_Cards_002_text > h4 {
+
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+
+}
+
+.Packages_Rows_02_Cards_003_text > h4 {
+
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+
+}
+
+.Packages_Rows_02_Cards_004_text > h4 {
+
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+
+}
+
+div > h4 {
+    color: black;
+    text-align: right;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.Packages_Rows_01_Cards > div {
+    
+    
+    
+    text-align: justify;
+    border-radius: 5px;
+    text-align: center;
+    justify-content: center;
+}
+
+div > p {
+    color: black;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+
+
+.Packages { /* cor do card */
+    background-color: #f1df77;
+    padding: 50px 20px;
+    
+}
+
+
+
+.Packages h1, .Packages h2 { /* cor da fonte dos cards */
+    color: #333;
+}
+
+.Packages_Rows_01_Cards, .Packages_Rows_02_Cards { /* os cards flutuam e alinhamento do texto*/
+    text-align: center;
+    display: flex;
+    
+}
+
+.Packages_Rows_01_Cards div, .Packages_Rows_02_Cards div { /*largura dos cards */
+    background-color: white;  
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.Packages_Rows_01_Cards_001_texto, .Packages_Rows_01_Cards_001_Preço {
+    margin-bottom: 50px;
+}
+
+.Packages_Rows_01_Cards_001_Preço h5 {
+    color: #6b61ff;
+    font-size: 220px;
+}
+
+.Destination_Box_01  a { /* proximo ao rodapé */
+    text-align: center;
+    font-size: 50px;
+    text-decoration: none; 
+}
+
+.Destination_Box_02 a {
+    text-align: center;
+    font-size: 50px;
+    text-decoration: none; 
+
+}
+
+a {
+    display: block;
+    font-size: 50px;
+}
+
+.About_Box_Title a {
+
+    text-align: center;
+    font-size: 80px;
+    text-decoration: none; 
+
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    
+}
+
+footer .Contacts_Box_Main { /*Redes Sociais */
+    
+    display: flex;
+    width: 50%;
+    padding-left: 30px;  
+    
+} 
+
+footer .Contacts_Box_Main_Contacts { /*Contato*/
+    
+    display: inline-block;
+    width: 100%; 
+   
+   
+
+}
+
+footer .Contacts_Box_Main_Contacts h1 { /*Contato*/
+    font-size: 30px;
+    text-align: right;
+    width: 200%;
+}
+
+footer .Contacts_Box_Main_Contacts_Items h2 { /*telefone*/
+    font-size: 20px; 
+    text-align: center;
+    width: 360%;
+}
+
+
+
+footer .Contacts_Box_Main_Contacts_Items h3 { /*email*/
+    font-size: 20px;
+    text-align: center;
+    width: 370%;
+}
+
+
+footer .Contacts_Box_Main_Social h1 { /*redes sociais*/
+    font-size: 30px;
+    text-align: center;
+}
+
+footer .Contacts_Box_Main_Social img {
+    width: 40px;
+    height: 40px;
+    
+}
+

@@ -1,0 +1,14 @@
+Pacotes de destaques -
+    Pacotes nacionais:
+        Rio de Janeiro
+        São Paulo
+        Florianópolis
+        Fernando de noronha
+    
+    Pacotes Internacionais:
+        Paris, França
+        Orlando, EUA
+        Tóquio, Japão
+        Cancún, México
+
+Destinos mais procurados:
